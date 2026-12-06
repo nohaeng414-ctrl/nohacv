@@ -20,7 +20,7 @@ const arabicFont = IBM_Plex_Sans_Arabic({
 
 export const metadata: Metadata = {
   title: {
-    default: "نهى الزيبق | مطورة ويب وهندسة نظم معلومات",
+    default: "نهى الزيبق",
     template: "%s | نهى الزيبق",
   },
   description: "السيرة الذاتية ومعرض الأعمال التقنية - تطوير الويب وهندسة نظم المعلومات.",
